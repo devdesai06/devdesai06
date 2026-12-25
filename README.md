@@ -91,32 +91,11 @@ A freelance marketplace with client and freelancer workflows, OTP authentication
 
 ---
 
-## 📈 GitHub Activity
-
-<div align="center">
-
-<a href="https://github.com/devdesai06">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=devdesai06&bg_color=0d1117&color=a78bfa&line=8b5cf6&point=c4b5fd&area=true&hide_border=true&radius=8" width="100%" alt="GitHub contribution activity" />
-</a>
-
-[![Followers](https://img.shields.io/github/followers/devdesai06?style=flat-square&color=8B5CF6&logo=github&label=Followers)](https://github.com/devdesai06?tab=followers)
-[![Bank API Stars](https://img.shields.io/github/stars/devdesai06/Bank-Transfer-api?style=flat-square&color=8B5CF6&logo=github&label=Bank%20API%20Stars)](https://github.com/devdesai06/Bank-Transfer-api)
-
-[View my GitHub contributions](https://github.com/devdesai06#year-list-container)
-
-<sub>Not every four-hour debugging session gets a green square.</sub>
-
-</div>
-
----
-
 <div align="center">
 
 ### Build. Break. Learn. Repeat.
 
 Always happy to talk about software, startups, interesting ideas, or chai.
-
-**We may be small, but our goal is tall.**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" alt="" />
 
